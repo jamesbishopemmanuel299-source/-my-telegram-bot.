@@ -1,0 +1,1 @@
+python-telegram-bot==22.5\nhttpx>=0.27,<1\nwebsockets>=13,<16\n
