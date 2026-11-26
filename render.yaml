@@ -1,0 +1,16 @@
+services:
+  - type: worker
+    name: bonago-telegram-trading-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: DERIV_APP_ID
+        value: "1089"
+      - key: DEFAULT_SYMBOL
+        value: "1HZ100V"
